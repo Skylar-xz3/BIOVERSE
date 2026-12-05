@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>BIOVERSE | La química de la vida</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<header><a class="logo" href="#inicio">⬡ BIO<span>VERSE</span></a>
+
+<nav><a href="#moleculas">Moléculas</a><a href="#lab">Laboratorio</a><a href="#galeria">Galería</a><a href="#quiz">Reto</a></nav></header>
+
+<main>
+
+<section class="hero" id="inicio">
+
+<canvas id="particles" aria-hidden="true"></canvas>
+
+<div class="intro"><small>01 / EXPLORA LO INVISIBLE</small>
+
+<h1>La vida tiene<br><em>su propia química.</em></h1>
+
+<p>Descubre cómo las moléculas, las enzimas y el ADN hacen posible la vida. Un laboratorio digital para mentes curiosas.</p>
+
+<a class="btn" href="#lab">Entrar al laboratorio ↗</a></div>
+
+<div class="heroart"><svg id="dna" viewBox="0 0 420 460" role="img" aria-label="Doble hélice de ADN animada"></svg><div class="chip">ADN / DOBLE HÉLICE</div></div>
+
+</section>
+
+<div class="metrics"><div><b>4</b> bases del ADN</div><div><b>20</b> aminoácidos estándar</div><div><b>3</b> simulaciones y retos</div></div>
+
+<section id="moleculas"><small>02 / BIBLIOTECA MOLECULAR</small><h2>Pequeñas estructuras.<br>Grandes funciones.</h2>
+
+<p>Selecciona una familia de biomoléculas para explorarla.</p>
+
+<div id="filters"></div><div id="cards" class="grid"></div></section>
+
+<section id="lab"><small>03 / LABORATORIO VIRTUAL</small><h2>Experimenta con las enzimas.</h2>
+
+<div class="split"><div class="panel"><canvas id="enzyme" width="560" height="300" aria-label="Simulación de enzimas y sustratos"></canvas><p>Las enzimas aceleran reacciones químicas.</p></div>
+
+<div class="panel"><h3>Control del experimento</h3><label>Temperatura: <output id="tempOut">37</output> °C<input id="temp" type="range" min="0" max="80" value="37"></label><label>pH: <output id="phOut">7</output><input id="ph" type="range" min="1" max="14" step="0.5" value="7"></label><h3>Actividad relativa: <output id="activity">100%</output></h3><div class="track"><div id="bar"></div></div><canvas id="chart" width="440" height="190" aria-label="Curva de actividad según temperatura"></canvas><small>Modelo ilustrativo de una enzima con óptimo a 37 °C y pH 7. No representa todas las enzimas.</small></div></div></section>
+
+<section id="galeria"><small>04 / ATLAS VISUAL</small><h2>Un universo microscópico.</h2><div id="gallery" class="gallery"></div><dialog id="photo"><button id="close">Cerrar ×</button><div id="large"></div></dialog></section>
+
+<section id="quiz"><small>05 / PONTE A PRUEBA</small><h2>¿Cuánto sabes?</h2><div class="panel"><p id="question"></p><div id="answers"></div><p id="feedback" role="status"></p><button id="next" class="btn">Siguiente →</button></div></section>
+
+<section id="contacto"><small>06 / COMUNIDAD</small><h2>La ciencia empieza con una pregunta.</h2><form id="form" class="panel"><label>Nombre<input required placeholder="Tu nombre"></label><label>Correo<input required type="email" placeholder="correo@ejemplo.com"></label><label>Tu pregunta<textarea required placeholder="¿Qué quieres descubrir?"></textarea></label><button class="btn">Enviar consulta</button><p id="message" role="status"></p></form></section>
+
+</main><footer>BIOVERSE · Proyecto educativo de bioquímica <a href="#inicio">Volver arriba ↑</a></footer>
+
+<script src="script.js"></script></body></html>
+
